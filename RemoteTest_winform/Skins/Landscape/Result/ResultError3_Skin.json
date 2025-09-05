@@ -1,0 +1,53 @@
+{
+    "Information": "ResultError3",
+    "Debug": 0,
+    "Offset_X" : 190, 
+    "Offset_Y" : 146, 
+    "Size_W" : 1540, 
+    "Size_H" : 788, 
+    "KOR": {
+        "Background": "ResultError3_KOR.png",
+        "Texts": [
+		{"ID": "ID_MESSAGE", "X": 0, "Y": 180, "W": 818, "H": 220}
+	],
+        "Buttons": [
+		{"ID": "ID_OK", "X": 555, "Y": 629, "W": 430, "H": 100}
+	]
+    },
+    "ENG": {
+        "Background": "ResultError3_ENG.png",
+        "Texts": [
+		{"ID": "ID_MESSAGE", "X": 0, "Y": 180, "W": 818, "H": 220}
+	],
+        "Buttons": [
+		{"ID": "ID_OK", "X": 555, "Y": 629, "W": 430, "H": 100}
+	]
+    },
+    "CHS": {
+        "Background": "ResultError3_CHS.png",
+        "Texts": [
+		{"ID": "ID_MESSAGE", "X": 0, "Y": 180, "W": 818, "H": 220}
+	],
+        "Buttons": [
+		{"ID": "ID_OK", "X": 555, "Y": 629, "W": 430, "H": 100}
+	]
+    },
+    "CHT": {
+        "Background": "ResultError3_CHT.png",
+        "Texts": [
+		{"ID": "ID_MESSAGE", "X": 0, "Y": 180, "W": 818, "H": 220}
+	],
+        "Buttons": [
+		{"ID": "ID_OK", "X": 555, "Y": 629, "W": 430, "H": 100}
+	]
+    },
+    "JPN": {
+        "Background": "ResultError3_JPN.png",
+        "Texts": [
+		{"ID": "ID_MESSAGE", "X": 0, "Y": 180, "W": 818, "H": 220}
+	],
+        "Buttons": [
+		{"ID": "ID_OK", "X": 555, "Y": 629, "W": 430, "H": 100}
+	]
+    }
+}

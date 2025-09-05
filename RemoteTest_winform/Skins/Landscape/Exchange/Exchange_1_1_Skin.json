@@ -1,0 +1,53 @@
+{
+    "Information": "Exchange_1_1",
+    "Debug": 0,
+    "Offset_X" : 190, 
+    "Offset_Y" : 146, 
+    "Size_W" : 1540, 
+    "Size_H" : 788, 
+    "KOR": {
+        "Background": "Exchange_1_1_KOR.png",
+        "Texts": [
+		{"ID": "ID_TITLE", "X": 0, "Y": 339, "W": 1540, "H": 60}
+	],
+        "Buttons": [
+		{"ID": "ID_OK", "X": 555, "Y": 595, "W": 430, "H": 101}
+	]
+    },
+    "ENG": {
+        "Background": "Exchange_1_1_ENG.png",
+        "Texts": [
+		{"ID": "ID_TITLE", "X": 0, "Y": 339, "W": 1540, "H": 60}
+	],
+        "Buttons": [
+		{"ID": "ID_OK", "X": 555, "Y": 595, "W": 430, "H": 101}
+	]
+    },
+    "CHS": {
+        "Background": "Exchange_1_1_CHS.png",
+        "Texts": [
+		{"ID": "ID_TITLE", "X": 0, "Y": 339, "W": 1540, "H": 60}
+	],
+        "Buttons": [
+		{"ID": "ID_OK", "X": 555, "Y": 595, "W": 430, "H": 101}
+	]
+    },
+    "CHT": {
+        "Background": "Exchange_1_1_CHT.png",
+        "Texts": [
+		{"ID": "ID_TITLE", "X": 0, "Y": 339, "W": 1540, "H": 60}
+	],
+        "Buttons": [
+		{"ID": "ID_OK", "X": 555, "Y": 595, "W": 430, "H": 101}
+	]
+    },
+    "JPN": {
+        "Background": "Exchange_1_1_JPN.png",
+        "Texts": [
+		{"ID": "ID_TITLE", "X": 0, "Y": 339, "W": 1540, "H": 60}
+	],
+        "Buttons": [
+		{"ID": "ID_OK", "X": 555, "Y": 595, "W": 430, "H": 101}
+	]
+    }
+}

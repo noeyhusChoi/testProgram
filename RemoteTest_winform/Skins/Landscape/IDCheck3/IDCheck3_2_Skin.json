@@ -1,0 +1,58 @@
+{
+    "Information": "IDCheck3_2",
+    "Debug": 0,
+    "Offset_X" : 190, 
+    "Offset_Y" : 146, 
+    "Size_W" : 1540, 
+    "Size_H" : 788, 
+    "KOR": {
+        "Background": "IDCheck3_2_KOR.png",
+        "Images": [
+		{"ID": "ID_GIF", "X": 105, "Y": 174, "W": 742, "H": 550}
+	],
+        "Buttons": [
+		{"ID": "ID_OK", "X": 897, "Y": 624, "W": 540, "H": 100},
+		{"ID": "ID_NEXT", "X": 105, "Y": 174, "W": 761, "H": 550}
+	]
+    },
+    "ENG": {
+        "Background": "IDCheck3_2_ENG.png",
+        "Images": [
+		{"ID": "ID_GIF", "X": 105, "Y": 174, "W": 742, "H": 550}
+	],
+        "Buttons": [
+		{"ID": "ID_OK", "X": 897, "Y": 624, "W": 540, "H": 100},
+		{"ID": "ID_NEXT", "X": 105, "Y": 174, "W": 761, "H": 550}
+	]
+    },
+    "CHS": {
+        "Background": "IDCheck3_2_CHS.png",
+        "Images": [
+		{"ID": "ID_GIF", "X": 105, "Y": 174, "W": 742, "H": 550}
+	],
+        "Buttons": [
+		{"ID": "ID_OK", "X": 897, "Y": 624, "W": 540, "H": 100},
+		{"ID": "ID_NEXT", "X": 105, "Y": 174, "W": 761, "H": 550}
+	]
+    },
+    "CHT": {
+        "Background": "IDCheck3_2_CHT.png",
+        "Images": [
+		{"ID": "ID_GIF", "X": 105, "Y": 174, "W": 742, "H": 550}
+	],
+        "Buttons": [
+		{"ID": "ID_OK", "X": 897, "Y": 624, "W": 540, "H": 100},
+		{"ID": "ID_NEXT", "X": 105, "Y": 174, "W": 761, "H": 550}
+	]
+    },
+    "JPN": {
+        "Background": "IDCheck3_2_JPN.png",
+        "Images": [
+		{"ID": "ID_GIF", "X": 105, "Y": 174, "W": 742, "H": 550}
+	],
+        "Buttons": [
+		{"ID": "ID_OK", "X": 897, "Y": 624, "W": 540, "H": 100},
+		{"ID": "ID_NEXT", "X": 105, "Y": 174, "W": 761, "H": 550}
+	]
+    }
+}

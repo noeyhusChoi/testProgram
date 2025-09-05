@@ -1,0 +1,149 @@
+{
+    "Information": "Exchange",
+    "Debug": 0,
+    "KOR": {
+        "Background": "Exchange_Buy_KOR.png",
+        "Images": [
+		{"ID": "ID_FRAME", "X": 192, "Y": 390, "W": 1546, "H": 520},
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101}			
+	],
+        "Buttons": [
+		{"ID": "ID_BACK", "X": 1709, "Y": 60, "W": 139, "H": 67},
+		{"ID": "ID_CLOSE", "X": 72, "Y": 60, "W": 147, "H": 67},
+
+		{"ID": "ID_CURRENCY01", "X": 192, "Y": 390, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY02", "X": 507, "Y": 390, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY03", "X": 821, "Y": 390, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY04", "X": 1136, "Y": 390, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY05", "X": 1451, "Y": 390, "W": 277, "H": 145},
+
+		{"ID": "ID_CURRENCY06", "X": 192, "Y": 573, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY07", "X": 507, "Y": 573, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY08", "X": 821, "Y": 573, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY09", "X": 1136, "Y": 573, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY10", "X": 1451, "Y": 573, "W": 277, "H": 145},
+
+		{"ID": "ID_CURRENCY11", "X": 192, "Y": 755, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY12", "X": 507, "Y": 755, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY13", "X": 821, "Y": 755, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY14", "X": 1136, "Y": 755, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY15", "X": 1451, "Y": 755, "W": 277, "H": 145}
+	]
+    },
+    "ENG": {
+        "Background": "Exchange_Buy_ENG.png",
+        "Images": [
+		{"ID": "ID_FRAME", "X": 192, "Y": 390, "W": 1546, "H": 520},
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101}			
+	],
+        "Buttons": [
+		{"ID": "ID_BACK", "X": 1709, "Y": 60, "W": 139, "H": 67},
+		{"ID": "ID_CLOSE", "X": 72, "Y": 60, "W": 147, "H": 67},
+
+		{"ID": "ID_CURRENCY01", "X": 192, "Y": 390, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY02", "X": 507, "Y": 390, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY03", "X": 821, "Y": 390, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY04", "X": 1136, "Y": 390, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY05", "X": 1451, "Y": 390, "W": 277, "H": 145},
+
+		{"ID": "ID_CURRENCY06", "X": 192, "Y": 573, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY07", "X": 507, "Y": 573, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY08", "X": 821, "Y": 573, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY09", "X": 1136, "Y": 573, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY10", "X": 1451, "Y": 573, "W": 277, "H": 145},
+
+		{"ID": "ID_CURRENCY11", "X": 192, "Y": 755, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY12", "X": 507, "Y": 755, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY13", "X": 821, "Y": 755, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY14", "X": 1136, "Y": 755, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY15", "X": 1451, "Y": 755, "W": 277, "H": 145}
+	]
+    },
+    "CHS": {
+        "Background": "Exchange_Buy_CHS.png",
+        "Images": [
+		{"ID": "ID_FRAME", "X": 192, "Y": 390, "W": 1546, "H": 520},
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101}			
+	],
+        "Buttons": [
+		{"ID": "ID_BACK", "X": 1709, "Y": 60, "W": 139, "H": 67},
+		{"ID": "ID_CLOSE", "X": 72, "Y": 60, "W": 147, "H": 67},
+
+		{"ID": "ID_CURRENCY01", "X": 192, "Y": 390, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY02", "X": 507, "Y": 390, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY03", "X": 821, "Y": 390, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY04", "X": 1136, "Y": 390, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY05", "X": 1451, "Y": 390, "W": 277, "H": 145},
+
+		{"ID": "ID_CURRENCY06", "X": 192, "Y": 573, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY07", "X": 507, "Y": 573, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY08", "X": 821, "Y": 573, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY09", "X": 1136, "Y": 573, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY10", "X": 1451, "Y": 573, "W": 277, "H": 145},
+
+		{"ID": "ID_CURRENCY11", "X": 192, "Y": 755, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY12", "X": 507, "Y": 755, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY13", "X": 821, "Y": 755, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY14", "X": 1136, "Y": 755, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY15", "X": 1451, "Y": 755, "W": 277, "H": 145}
+	]
+    },
+    "CHT": {
+        "Background": "Exchange_Buy_CHT.png",
+        "Images": [
+		{"ID": "ID_FRAME", "X": 192, "Y": 390, "W": 1546, "H": 520},
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101}			
+	],
+        "Buttons": [
+		{"ID": "ID_BACK", "X": 1709, "Y": 60, "W": 139, "H": 67},
+		{"ID": "ID_CLOSE", "X": 72, "Y": 60, "W": 147, "H": 67},
+
+		{"ID": "ID_CURRENCY01", "X": 192, "Y": 390, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY02", "X": 507, "Y": 390, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY03", "X": 821, "Y": 390, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY04", "X": 1136, "Y": 390, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY05", "X": 1451, "Y": 390, "W": 277, "H": 145},
+
+		{"ID": "ID_CURRENCY06", "X": 192, "Y": 573, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY07", "X": 507, "Y": 573, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY08", "X": 821, "Y": 573, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY09", "X": 1136, "Y": 573, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY10", "X": 1451, "Y": 573, "W": 277, "H": 145},
+
+		{"ID": "ID_CURRENCY11", "X": 192, "Y": 755, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY12", "X": 507, "Y": 755, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY13", "X": 821, "Y": 755, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY14", "X": 1136, "Y": 755, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY15", "X": 1451, "Y": 755, "W": 277, "H": 145}
+	]
+    },
+    "JPN": {
+        "Background": "Exchange_Buy_JPN.png",
+        "Images": [
+		{"ID": "ID_FRAME", "X": 192, "Y": 390, "W": 1546, "H": 520},
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101}			
+	],
+        "Buttons": [
+		{"ID": "ID_BACK", "X": 1709, "Y": 60, "W": 139, "H": 67},
+		{"ID": "ID_CLOSE", "X": 72, "Y": 60, "W": 147, "H": 67},
+
+		{"ID": "ID_CURRENCY01", "X": 192, "Y": 390, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY02", "X": 507, "Y": 390, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY03", "X": 821, "Y": 390, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY04", "X": 1136, "Y": 390, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY05", "X": 1451, "Y": 390, "W": 277, "H": 145},
+
+		{"ID": "ID_CURRENCY06", "X": 192, "Y": 573, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY07", "X": 507, "Y": 573, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY08", "X": 821, "Y": 573, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY09", "X": 1136, "Y": 573, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY10", "X": 1451, "Y": 573, "W": 277, "H": 145},
+
+		{"ID": "ID_CURRENCY11", "X": 192, "Y": 755, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY12", "X": 507, "Y": 755, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY13", "X": 821, "Y": 755, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY14", "X": 1136, "Y": 755, "W": 277, "H": 145},
+		{"ID": "ID_CURRENCY15", "X": 1451, "Y": 755, "W": 277, "H": 145}
+	]
+    }
+}

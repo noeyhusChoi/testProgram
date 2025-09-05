@@ -1,0 +1,84 @@
+{
+    "Information": "Menu",
+    "Debug": 0,
+    "KOR": {
+        "Background": "Menu_KOR.png",
+        "Images": [
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101}
+	],
+        "Texts": [
+		{"ID": "ID_BRANCH_NAME", "X": 228, "Y": 65, "W": 780, "H": 65},
+		{"ID": "ID_SELL", "X": 195, "Y": 410, "W": 650, "H": 90},
+		{"ID": "ID_BUY", "X": 1080, "Y": 410, "W": 650, "H": 90},			
+	],
+        "Buttons": [
+		{"ID": "ID_SELL", "X": 158, "Y": 383, "W": 770, "H": 435},
+		{"ID": "ID_BUY", "X": 1008, "Y": 383, "W": 770, "H": 435},
+		{"ID": "ID_STOP", "X": 1709, "Y": 60, "W": 139, "H": 67}
+	]
+    },
+    "ENG": {
+        "Background": "Menu_ENG.png",
+        "Images": [
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101}
+	],
+        "Texts": [
+		{"ID": "ID_BRANCH_NAME", "X": 228, "Y": 65, "W": 780, "H": 65},
+		{"ID": "ID_SELL", "X": 195, "Y": 410, "W": 650, "H": 90},
+		{"ID": "ID_BUY", "X": 1080, "Y": 410, "W": 650, "H": 90},			
+	],
+        "Buttons": [
+		{"ID": "ID_SELL", "X": 158, "Y": 383, "W": 770, "H": 435},
+		{"ID": "ID_BUY", "X": 1008, "Y": 383, "W": 770, "H": 435},
+		{"ID": "ID_STOP", "X": 1709, "Y": 60, "W": 139, "H": 67}
+	]
+    },
+    "CHS": {
+        "Background": "Menu_CHS.png",
+        "Images": [
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101}
+	],
+        "Texts": [
+		{"ID": "ID_BRANCH_NAME", "X": 228, "Y": 65, "W": 780, "H": 65},
+		{"ID": "ID_SELL", "X": 195, "Y": 410, "W": 650, "H": 90},
+		{"ID": "ID_BUY", "X": 1080, "Y": 410, "W": 650, "H": 90},			
+	],
+        "Buttons": [
+		{"ID": "ID_SELL", "X": 158, "Y": 383, "W": 770, "H": 435},
+		{"ID": "ID_BUY", "X": 1008, "Y": 383, "W": 770, "H": 435},
+		{"ID": "ID_STOP", "X": 1709, "Y": 60, "W": 139, "H": 67}
+	]
+    },
+    "CHT": {
+        "Background": "Menu_CHT.png",
+        "Images": [
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101}
+	],
+        "Texts": [
+		{"ID": "ID_BRANCH_NAME", "X": 228, "Y": 65, "W": 780, "H": 65},
+		{"ID": "ID_SELL", "X": 195, "Y": 410, "W": 650, "H": 90},
+		{"ID": "ID_BUY", "X": 1080, "Y": 410, "W": 650, "H": 90},			
+	],
+        "Buttons": [
+		{"ID": "ID_SELL", "X": 158, "Y": 383, "W": 770, "H": 435},
+		{"ID": "ID_BUY", "X": 1008, "Y": 383, "W": 770, "H": 435},
+		{"ID": "ID_STOP", "X": 1709, "Y": 60, "W": 139, "H": 67}
+	]
+    },
+    "JPN": {
+        "Background": "Menu_JPN.png",
+        "Images": [
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101}
+	],
+        "Texts": [
+		{"ID": "ID_BRANCH_NAME", "X": 228, "Y": 65, "W": 780, "H": 65},
+		{"ID": "ID_SELL", "X": 195, "Y": 410, "W": 650, "H": 90},
+		{"ID": "ID_BUY", "X": 1080, "Y": 410, "W": 650, "H": 90},			
+	],
+        "Buttons": [
+		{"ID": "ID_SELL", "X": 158, "Y": 383, "W": 770, "H": 435},
+		{"ID": "ID_BUY", "X": 1008, "Y": 383, "W": 770, "H": 435},
+		{"ID": "ID_STOP", "X": 1709, "Y": 60, "W": 139, "H": 67}
+	]
+    }
+}

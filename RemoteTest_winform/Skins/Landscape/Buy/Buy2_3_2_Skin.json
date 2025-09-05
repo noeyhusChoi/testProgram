@@ -1,0 +1,68 @@
+{
+    "Information": "Buy2_3_2",
+    "Debug": 0,
+    "Offset_X" : 190, 
+    "Offset_Y" : 146, 
+    "Size_W" : 1540, 
+    "Size_H" : 788, 
+    "KOR": {
+        "Background": "Buy2_3_2_KOR.png",
+        "Texts": [
+		{"ID": "ID_MIN_EXCHANGE1", "X": 459, "Y": 457, "W": 554, "H": 70},
+		{"ID": "ID_MIN_EXCHANGE2", "X": 1013, "Y": 457, "W": 70, "H": 70},
+		{"ID": "ID_GIVE1", "X": 459, "Y": 527, "W": 554, "H": 70},
+		{"ID": "ID_GIVE2", "X": 1013, "Y": 527, "W": 70, "H": 70}
+	],
+        "Buttons": [
+		{"ID": "ID_OK", "X": 554, "Y": 630, "W": 430, "H": 101}
+	]
+    },
+    "ENG": {
+        "Background": "Buy2_3_2_ENG.png",
+        "Texts": [
+		{"ID": "ID_MIN_EXCHANGE1", "X": 459, "Y": 457, "W": 554, "H": 70},
+		{"ID": "ID_MIN_EXCHANGE2", "X": 1013, "Y": 457, "W": 70, "H": 70},
+		{"ID": "ID_GIVE1", "X": 459, "Y": 527, "W": 554, "H": 70},
+		{"ID": "ID_GIVE2", "X": 1013, "Y": 527, "W": 70, "H": 70}
+	],
+        "Buttons": [
+		{"ID": "ID_OK", "X": 554, "Y": 630, "W": 430, "H": 101}
+	]
+    },
+    "CHS": {
+        "Background": "Buy2_3_2_CHS.png",
+        "Texts": [
+		{"ID": "ID_MIN_EXCHANGE1", "X": 459, "Y": 457, "W": 554, "H": 70},
+		{"ID": "ID_MIN_EXCHANGE2", "X": 1013, "Y": 457, "W": 70, "H": 70},
+		{"ID": "ID_GIVE1", "X": 459, "Y": 527, "W": 554, "H": 70},
+		{"ID": "ID_GIVE2", "X": 1013, "Y": 527, "W": 70, "H": 70}
+	],
+        "Buttons": [
+		{"ID": "ID_OK", "X": 554, "Y": 630, "W": 430, "H": 101}
+	]
+    },
+    "CHT": {
+        "Background": "Buy2_3_2_CHT.png",
+        "Texts": [
+		{"ID": "ID_MIN_EXCHANGE1", "X": 459, "Y": 457, "W": 554, "H": 70},
+		{"ID": "ID_MIN_EXCHANGE2", "X": 1013, "Y": 457, "W": 70, "H": 70},
+		{"ID": "ID_GIVE1", "X": 459, "Y": 527, "W": 554, "H": 70},
+		{"ID": "ID_GIVE2", "X": 1013, "Y": 527, "W": 70, "H": 70}
+	],
+        "Buttons": [
+		{"ID": "ID_OK", "X": 554, "Y": 630, "W": 430, "H": 101}
+	]
+    },
+    "JPN": {
+        "Background": "Buy2_3_2_JPN.png",
+        "Texts": [
+		{"ID": "ID_MIN_EXCHANGE1", "X": 459, "Y": 457, "W": 554, "H": 70},
+		{"ID": "ID_MIN_EXCHANGE2", "X": 1013, "Y": 457, "W": 70, "H": 70},
+		{"ID": "ID_GIVE1", "X": 459, "Y": 527, "W": 554, "H": 70},
+		{"ID": "ID_GIVE2", "X": 1013, "Y": 527, "W": 70, "H": 70}
+	],
+        "Buttons": [
+		{"ID": "ID_OK", "X": 554, "Y": 630, "W": 430, "H": 101}
+	]
+    }
+}

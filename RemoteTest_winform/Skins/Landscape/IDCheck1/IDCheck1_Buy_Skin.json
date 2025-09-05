@@ -1,0 +1,74 @@
+{
+    "Information": "IDCheck1_Buy",
+    "Debug": 0,
+    "KOR": {
+        "Background": "IDCheck1_Buy_KOR.png",
+        "Images": [
+		{"ID": "ID_CHECK", "X": 1491, "Y": 712, "W": 40, "H": 40},
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101}
+	],
+        "Buttons": [
+		{"ID": "ID_HOME", "X": 72, "Y": 60, "W": 147, "H": 68},
+		{"ID": "ID_PREV", "X": 1709, "Y": 60, "W": 139, "H": 68},
+		{"ID": "ID_TERMS1", "X": 1448, "Y": 558, "W": 400, "H": 100},
+		{"ID": "ID_TERMS2", "X": 1448, "Y": 682, "W": 400, "H": 100},
+		{"ID": "ID_NEXT", "X": 1448, "Y": 806, "W": 400, "H": 100}
+	]
+    },
+    "ENG": {
+        "Background": "IDCheck1_Buy_ENG.png",
+        "Images": [
+		{"ID": "ID_CHECK", "X": 1469, "Y": 712, "W": 40, "H": 40},
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101}
+	],
+        "Buttons": [
+		{"ID": "ID_HOME", "X": 72, "Y": 60, "W": 147, "H": 68},
+		{"ID": "ID_PREV", "X": 1709, "Y": 60, "W": 139, "H": 68},
+		{"ID": "ID_TERMS1", "X": 1448, "Y": 558, "W": 400, "H": 100},
+		{"ID": "ID_TERMS2", "X": 1448, "Y": 682, "W": 400, "H": 100},
+		{"ID": "ID_NEXT", "X": 1448, "Y": 806, "W": 400, "H": 100}
+	]
+    },
+    "CHS": {
+        "Background": "IDCheck1_Buy_CHS.png",
+        "Images": [
+		{"ID": "ID_CHECK", "X": 1494, "Y": 712, "W": 40, "H": 40},
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101}
+	],
+        "Buttons": [
+		{"ID": "ID_HOME", "X": 72, "Y": 60, "W": 147, "H": 68},
+		{"ID": "ID_PREV", "X": 1709, "Y": 60, "W": 139, "H": 68},
+		{"ID": "ID_TERMS1", "X": 1448, "Y": 558, "W": 400, "H": 100},
+		{"ID": "ID_TERMS2", "X": 1448, "Y": 682, "W": 400, "H": 100},
+		{"ID": "ID_NEXT", "X": 1448, "Y": 806, "W": 400, "H": 100}
+	]
+    },
+    "CHT": {
+        "Background": "IDCheck1_Buy_CHT.png",
+        "Images": [
+		{"ID": "ID_CHECK", "X": 1494, "Y": 712, "W": 40, "H": 40},
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101}
+	],
+        "Buttons": [
+		{"ID": "ID_HOME", "X": 72, "Y": 60, "W": 147, "H": 68},
+		{"ID": "ID_PREV", "X": 1709, "Y": 60, "W": 139, "H": 68},
+		{"ID": "ID_TERMS1", "X": 1448, "Y": 558, "W": 400, "H": 100},
+		{"ID": "ID_TERMS2", "X": 1448, "Y": 682, "W": 400, "H": 100},
+		{"ID": "ID_NEXT", "X": 1448, "Y": 806, "W": 400, "H": 100}
+	]
+    },
+    "JPN": {
+        "Background": "IDCheck1_Buy_JPN.png",
+        "Images": [
+		{"ID": "ID_CHECK", "X": 1491, "Y": 712, "W": 40, "H": 40},
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101}
+	],
+        "Buttons": [
+		{"ID": "ID_HOME", "X": 72, "Y": 60, "W": 147, "H": 68},
+		{"ID": "ID_PREV", "X": 1709, "Y": 60, "W": 139, "H": 68},
+		{"ID": "ID_TERMS1", "X": 1448, "Y": 558, "W": 400, "H": 100},
+		{"ID": "ID_TERMS2", "X": 1448, "Y": 682, "W": 400, "H": 100},
+		{"ID": "ID_NEXT", "X": 1448, "Y": 806, "W": 400, "H": 100}
+	]
+    }
+}

@@ -1,0 +1,104 @@
+{
+    "Information": "Result1_Buy",
+    "Debug": 0,
+    "KOR": {
+        "Background": "Result1_Buy_KOR.png",
+        "Images": [
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101},
+		{"ID": "ID_CURRENCY", "X": 626, "Y": 434, "W": 66, "H": 66}
+	],
+        "Texts": [
+		{"ID": "ID_EXCHANGE_RATE", "X": 393, "Y": 536, "W": 570, "H": 45},
+		{"ID": "ID_GIVE1", "X": 393, "Y": 600, "W": 570, "H": 45},
+		{"ID": "ID_GIVE2", "X": 393, "Y": 637, "W": 570, "H": 20},
+		{"ID": "ID_CHANGE1", "X": 393, "Y": 664, "W": 570, "H": 45},
+		{"ID": "ID_CHANGE2", "X": 393, "Y": 701, "W": 570, "H": 20},
+		{"ID": "ID_RECEIVE1", "X": 393, "Y": 769, "W": 570, "H": 55},
+		{"ID": "ID_RECEIVE2", "X": 393, "Y": 816, "W": 570, "H": 25}
+	],
+        "Buttons": [
+		{"ID": "ID_RECEIPT_YES", "X": 1084, "Y": 809, "W": 297, "H": 100},
+		{"ID": "ID_RECEIPT_NO", "X": 1413, "Y": 809, "W": 407, "H": 100}
+	]
+    },
+    "ENG": {
+        "Background": "Result1_Buy_ENG.png",
+        "Images": [
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101},
+		{"ID": "ID_CURRENCY", "X": 626, "Y": 434, "W": 66, "H": 66}
+	],
+        "Texts": [
+		{"ID": "ID_EXCHANGE_RATE", "X": 393, "Y": 536, "W": 570, "H": 45},
+		{"ID": "ID_GIVE1", "X": 393, "Y": 600, "W": 570, "H": 45},
+		{"ID": "ID_GIVE2", "X": 393, "Y": 637, "W": 570, "H": 20},
+		{"ID": "ID_CHANGE1", "X": 393, "Y": 664, "W": 570, "H": 45},
+		{"ID": "ID_CHANGE2", "X": 393, "Y": 701, "W": 570, "H": 20},
+		{"ID": "ID_RECEIVE1", "X": 393, "Y": 769, "W": 570, "H": 55},
+		{"ID": "ID_RECEIVE2", "X": 393, "Y": 816, "W": 570, "H": 25}
+	],
+        "Buttons": [
+		{"ID": "ID_RECEIPT_YES", "X": 1084, "Y": 809, "W": 297, "H": 100},
+		{"ID": "ID_RECEIPT_NO", "X": 1413, "Y": 809, "W": 407, "H": 100}
+	]
+    },
+    "CHS": {
+        "Background": "Result1_Buy_CHS.png",
+        "Images": [
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101},
+		{"ID": "ID_CURRENCY", "X": 626, "Y": 434, "W": 66, "H": 66}
+	],
+        "Texts": [
+		{"ID": "ID_EXCHANGE_RATE", "X": 393, "Y": 536, "W": 570, "H": 45},
+		{"ID": "ID_GIVE1", "X": 393, "Y": 600, "W": 570, "H": 45},
+		{"ID": "ID_GIVE2", "X": 393, "Y": 637, "W": 570, "H": 20},
+		{"ID": "ID_CHANGE1", "X": 393, "Y": 664, "W": 570, "H": 45},
+		{"ID": "ID_CHANGE2", "X": 393, "Y": 701, "W": 570, "H": 20},
+		{"ID": "ID_RECEIVE1", "X": 393, "Y": 769, "W": 570, "H": 55},
+		{"ID": "ID_RECEIVE2", "X": 393, "Y": 816, "W": 570, "H": 25}
+	],
+        "Buttons": [
+		{"ID": "ID_RECEIPT_YES", "X": 1084, "Y": 809, "W": 297, "H": 100},
+		{"ID": "ID_RECEIPT_NO", "X": 1413, "Y": 809, "W": 407, "H": 100}
+	]
+    },
+    "CHT": {
+        "Background": "Result1_Buy_CHT.png",
+        "Images": [
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101},
+		{"ID": "ID_CURRENCY", "X": 626, "Y": 434, "W": 66, "H": 66}
+	],
+        "Texts": [
+		{"ID": "ID_EXCHANGE_RATE", "X": 393, "Y": 536, "W": 570, "H": 45},
+		{"ID": "ID_GIVE1", "X": 393, "Y": 600, "W": 570, "H": 45},
+		{"ID": "ID_GIVE2", "X": 393, "Y": 637, "W": 570, "H": 20},
+		{"ID": "ID_CHANGE1", "X": 393, "Y": 664, "W": 570, "H": 45},
+		{"ID": "ID_CHANGE2", "X": 393, "Y": 701, "W": 570, "H": 20},
+		{"ID": "ID_RECEIVE1", "X": 393, "Y": 769, "W": 570, "H": 55},
+		{"ID": "ID_RECEIVE2", "X": 393, "Y": 816, "W": 570, "H": 25}
+	],
+        "Buttons": [
+		{"ID": "ID_RECEIPT_YES", "X": 1084, "Y": 809, "W": 297, "H": 100},
+		{"ID": "ID_RECEIPT_NO", "X": 1413, "Y": 809, "W": 407, "H": 100}
+	]
+    },
+    "JPN": {
+        "Background": "Result1_Buy_JPN.png",
+        "Images": [
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101},
+		{"ID": "ID_CURRENCY", "X": 626, "Y": 434, "W": 66, "H": 66}
+	],
+        "Texts": [
+		{"ID": "ID_EXCHANGE_RATE", "X": 393, "Y": 536, "W": 570, "H": 45},
+		{"ID": "ID_GIVE1", "X": 393, "Y": 600, "W": 570, "H": 45},
+		{"ID": "ID_GIVE2", "X": 393, "Y": 637, "W": 570, "H": 20},
+		{"ID": "ID_CHANGE1", "X": 393, "Y": 664, "W": 570, "H": 45},
+		{"ID": "ID_CHANGE2", "X": 393, "Y": 701, "W": 570, "H": 20},
+		{"ID": "ID_RECEIVE1", "X": 393, "Y": 769, "W": 570, "H": 55},
+		{"ID": "ID_RECEIVE2", "X": 393, "Y": 816, "W": 570, "H": 25}
+	],
+        "Buttons": [
+		{"ID": "ID_RECEIPT_YES", "X": 1084, "Y": 809, "W": 297, "H": 100},
+		{"ID": "ID_RECEIPT_NO", "X": 1413, "Y": 809, "W": 407, "H": 100}
+	]
+    }
+}

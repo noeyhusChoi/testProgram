@@ -1,0 +1,68 @@
+{
+    "Information": "Sell1_4",
+    "Debug": 0,
+    "Offset_X" : 190, 
+    "Offset_Y" : 146, 
+    "Size_W" : 1540, 
+    "Size_H" : 788, 
+    "KOR": {
+        "Background": "Sell1_4_KOR.png",
+        "Texts": [
+		{"ID": "ID_GIVE1", "X": 459, "Y": 382, "W": 554, "H": 70},
+		{"ID": "ID_GIVE2", "X": 1013, "Y": 382, "W": 70, "H": 70},
+		{"ID": "ID_DEPOSIT1", "X": 459, "Y": 452, "W": 554, "H": 70},
+		{"ID": "ID_DEPOSIT2", "X": 1013, "Y": 452, "W": 70, "H": 70}
+	],
+        "Buttons": [
+		{"ID": "ID_OK", "X": 555, "Y": 630, "W": 430, "H": 101}
+	]
+    },
+    "ENG": {
+        "Background": "Sell1_4_ENG.png",
+        "Texts": [
+		{"ID": "ID_GIVE1", "X": 459, "Y": 382, "W": 554, "H": 70},
+		{"ID": "ID_GIVE2", "X": 1013, "Y": 382, "W": 70, "H": 70},
+		{"ID": "ID_DEPOSIT1", "X": 459, "Y": 452, "W": 554, "H": 70},
+		{"ID": "ID_DEPOSIT2", "X": 1013, "Y": 452, "W": 70, "H": 70}
+	],
+        "Buttons": [
+		{"ID": "ID_OK", "X": 555, "Y": 630, "W": 430, "H": 101}
+	]
+    },
+    "CHS": {
+        "Background": "Sell1_4_CHS.png",
+        "Texts": [
+		{"ID": "ID_GIVE1", "X": 459, "Y": 382, "W": 554, "H": 70},
+		{"ID": "ID_GIVE2", "X": 1013, "Y": 382, "W": 70, "H": 70},
+		{"ID": "ID_DEPOSIT1", "X": 459, "Y": 452, "W": 554, "H": 70},
+		{"ID": "ID_DEPOSIT2", "X": 1013, "Y": 452, "W": 70, "H": 70}
+	],
+        "Buttons": [
+		{"ID": "ID_OK", "X": 555, "Y": 630, "W": 430, "H": 101}
+	]
+    },
+    "CHT": {
+        "Background": "Sell1_4_CHT.png",
+        "Texts": [
+		{"ID": "ID_GIVE1", "X": 459, "Y": 382, "W": 554, "H": 70},
+		{"ID": "ID_GIVE2", "X": 1013, "Y": 382, "W": 70, "H": 70},
+		{"ID": "ID_DEPOSIT1", "X": 459, "Y": 452, "W": 554, "H": 70},
+		{"ID": "ID_DEPOSIT2", "X": 1013, "Y": 452, "W": 70, "H": 70}
+	],
+        "Buttons": [
+		{"ID": "ID_OK", "X": 555, "Y": 630, "W": 430, "H": 101}
+	]
+    },
+    "JPN": {
+        "Background": "Sell1_4_JPN.png",
+        "Texts": [
+		{"ID": "ID_GIVE1", "X": 459, "Y": 382, "W": 554, "H": 70},
+		{"ID": "ID_GIVE2", "X": 1013, "Y": 382, "W": 70, "H": 70},
+		{"ID": "ID_DEPOSIT1", "X": 459, "Y": 452, "W": 554, "H": 70},
+		{"ID": "ID_DEPOSIT2", "X": 1013, "Y": 452, "W": 70, "H": 70}
+	],
+        "Buttons": [
+		{"ID": "ID_OK", "X": 555, "Y": 630, "W": 430, "H": 101}
+	]
+    }
+}

@@ -1,0 +1,94 @@
+{
+    "Information": "Result1_Sell",
+    "Debug": 0,
+    "KOR": {
+        "Background": "Result1_Sell_KOR.png",
+        "Images": [
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101},
+		{"ID": "ID_CURRENCY", "X": 461, "Y": 458, "W": 66, "H": 66}
+	],
+        "Texts": [
+		{"ID": "ID_EXCHANGE_RATE", "X": 393, "Y": 587, "W": 570, "H": 45},
+		{"ID": "ID_GIVE1", "X": 393, "Y": 658, "W": 570, "H": 45},
+		{"ID": "ID_GIVE2", "X": 393, "Y": 695, "W": 570, "H": 30},
+		{"ID": "ID_RECEIVE1", "X": 393, "Y": 761, "W": 570, "H": 65},
+		{"ID": "ID_RECEIVE2", "X": 393, "Y": 818, "W": 570, "H": 30}
+	],
+        "Buttons": [
+		{"ID": "ID_RECEIPT_YES", "X": 1084, "Y": 808, "W": 297, "H": 100},
+		{"ID": "ID_RECEIPT_NO", "X": 1413, "Y": 808, "W": 407, "H": 100}
+	]
+    },
+    "ENG": {
+        "Background": "Result1_Sell_ENG.png",
+        "Images": [
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101},
+		{"ID": "ID_CURRENCY", "X": 461, "Y": 458, "W": 66, "H": 66}
+	],
+        "Texts": [
+		{"ID": "ID_EXCHANGE_RATE", "X": 393, "Y": 587, "W": 570, "H": 45},
+		{"ID": "ID_GIVE1", "X": 393, "Y": 658, "W": 570, "H": 45},
+		{"ID": "ID_GIVE2", "X": 393, "Y": 695, "W": 570, "H": 30},
+		{"ID": "ID_RECEIVE1", "X": 393, "Y": 761, "W": 570, "H": 65},
+		{"ID": "ID_RECEIVE2", "X": 393, "Y": 818, "W": 570, "H": 30}
+	],
+        "Buttons": [
+		{"ID": "ID_RECEIPT_YES", "X": 1084, "Y": 808, "W": 297, "H": 100},
+		{"ID": "ID_RECEIPT_NO", "X": 1413, "Y": 808, "W": 407, "H": 100}
+	]
+    },
+    "CHS": {
+        "Background": "Result1_Sell_CHS.png",
+        "Images": [
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101},
+		{"ID": "ID_CURRENCY", "X": 461, "Y": 458, "W": 66, "H": 66}
+	],
+        "Texts": [
+		{"ID": "ID_EXCHANGE_RATE", "X": 393, "Y": 587, "W": 570, "H": 45},
+		{"ID": "ID_GIVE1", "X": 393, "Y": 658, "W": 570, "H": 45},
+		{"ID": "ID_GIVE2", "X": 393, "Y": 695, "W": 570, "H": 30},
+		{"ID": "ID_RECEIVE1", "X": 393, "Y": 761, "W": 570, "H": 65},
+		{"ID": "ID_RECEIVE2", "X": 393, "Y": 818, "W": 570, "H": 30}
+	],
+        "Buttons": [
+		{"ID": "ID_RECEIPT_YES", "X": 1084, "Y": 808, "W": 297, "H": 100},
+		{"ID": "ID_RECEIPT_NO", "X": 1413, "Y": 808, "W": 407, "H": 100}
+	]
+    },
+    "CHT": {
+        "Background": "Result1_Sell_CHT.png",
+        "Images": [
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101},
+		{"ID": "ID_CURRENCY", "X": 461, "Y": 458, "W": 66, "H": 66}
+	],
+        "Texts": [
+		{"ID": "ID_EXCHANGE_RATE", "X": 393, "Y": 587, "W": 570, "H": 45},
+		{"ID": "ID_GIVE1", "X": 393, "Y": 658, "W": 570, "H": 45},
+		{"ID": "ID_GIVE2", "X": 393, "Y": 695, "W": 570, "H": 30},
+		{"ID": "ID_RECEIVE1", "X": 393, "Y": 761, "W": 570, "H": 65},
+		{"ID": "ID_RECEIVE2", "X": 393, "Y": 818, "W": 570, "H": 30}
+	],
+        "Buttons": [
+		{"ID": "ID_RECEIPT_YES", "X": 1084, "Y": 808, "W": 297, "H": 100},
+		{"ID": "ID_RECEIPT_NO", "X": 1413, "Y": 808, "W": 407, "H": 100}
+	]
+    },
+    "JPN": {
+        "Background": "Result1_Sell_JPN.png",
+        "Images": [
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101},
+		{"ID": "ID_CURRENCY", "X": 461, "Y": 458, "W": 66, "H": 66}
+	],
+        "Texts": [
+		{"ID": "ID_EXCHANGE_RATE", "X": 393, "Y": 587, "W": 570, "H": 45},
+		{"ID": "ID_GIVE1", "X": 393, "Y": 658, "W": 570, "H": 45},
+		{"ID": "ID_GIVE2", "X": 393, "Y": 695, "W": 570, "H": 30},
+		{"ID": "ID_RECEIVE1", "X": 393, "Y": 761, "W": 570, "H": 65},
+		{"ID": "ID_RECEIVE2", "X": 393, "Y": 818, "W": 570, "H": 30}
+	],
+        "Buttons": [
+		{"ID": "ID_RECEIPT_YES", "X": 1084, "Y": 808, "W": 297, "H": 100},
+		{"ID": "ID_RECEIPT_NO", "X": 1413, "Y": 808, "W": 407, "H": 100}
+	]
+    }
+}

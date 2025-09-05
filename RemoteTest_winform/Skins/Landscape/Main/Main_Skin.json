@@ -1,0 +1,16 @@
+{
+    "Information": "Main",
+    "Debug": 0,
+    "KOR": {
+        "Background": "Main_BG.png",
+        "Images": [
+		{"ID": "ID_GIF", "X": 710, "Y": 290, "W": 500, "H": 500}
+	],
+        "Texts": [
+		{"ID": "ID_MESSAGE", "X": 613, "Y": 65, "W": 1198, "H": 80}
+	],
+        "Buttons": [
+			
+	]
+    }
+}

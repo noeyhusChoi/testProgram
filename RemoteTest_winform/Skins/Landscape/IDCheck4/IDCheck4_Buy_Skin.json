@@ -1,0 +1,59 @@
+{
+    "Information": "IDCheck4_Buy",
+    "Debug": 0,
+    "KOR": {
+        "Background": "IDCheck4_Buy_KOR.png",
+        "Images": [
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101},
+		{"ID": "ID_GIF", "X": 660, "Y": 289, "W": 600, "H": 442},			
+		{"ID": "ID_MSG", "X": 473, "Y": 580, "W": 974, "H": 200}
+	],
+        "Buttons": [
+		{"ID": "ID_NEXT", "X": 473, "Y": 580, "W": 974, "H": 200}
+	]
+    },
+    "ENG": {
+        "Background": "IDCheck4_Buy_ENG.png",
+        "Images": [
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101},
+		{"ID": "ID_GIF", "X": 660, "Y": 289, "W": 600, "H": 442},			
+		{"ID": "ID_MSG", "X": 473, "Y": 580, "W": 974, "H": 200}
+	],
+        "Buttons": [
+		{"ID": "ID_NEXT", "X": 473, "Y": 580, "W": 974, "H": 200}
+	]
+    },
+    "CHS": {
+        "Background": "IDCheck4_Buy_CHS.png",
+        "Images": [
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101},
+		{"ID": "ID_GIF", "X": 660, "Y": 289, "W": 600, "H": 442},			
+		{"ID": "ID_MSG", "X": 473, "Y": 580, "W": 974, "H": 200}
+	],
+        "Buttons": [
+		{"ID": "ID_NEXT", "X": 473, "Y": 580, "W": 974, "H": 200}
+	]
+    },
+    "CHT": {
+        "Background": "IDCheck4_Buy_CHT.png",
+        "Images": [
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101},
+		{"ID": "ID_GIF", "X": 660, "Y": 289, "W": 600, "H": 442},			
+		{"ID": "ID_MSG", "X": 473, "Y": 580, "W": 974, "H": 200}
+	],
+        "Buttons": [
+		{"ID": "ID_NEXT", "X": 473, "Y": 580, "W": 974, "H": 200}
+	]
+    },
+    "JPN": {
+        "Background": "IDCheck4_Buy_JPN.png",
+        "Images": [
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101},
+		{"ID": "ID_GIF", "X": 660, "Y": 289, "W": 600, "H": 442},			
+		{"ID": "ID_MSG", "X": 473, "Y": 580, "W": 974, "H": 200}
+	],
+        "Buttons": [
+		{"ID": "ID_NEXT", "X": 473, "Y": 580, "W": 974, "H": 200}
+	]
+    }
+}

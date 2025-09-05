@@ -1,0 +1,69 @@
+{
+    "Information": "IDCheck3_Sell",
+    "Debug": 0,
+    "KOR": {
+        "Background": "IDCheck3_Sell_KOR.png",
+        "Texts": [
+		{"ID": "ID_MSG", "X": 517, "Y": 880, "W": 882, "H": 77}
+	],
+        "Images": [
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101}
+	],
+        "Buttons": [
+		{"ID": "ID_HOME", "X": 72, "Y": 60, "W": 147, "H": 67},
+		{"ID": "ID_NEXT", "X": 72, "Y": 336, "W": 1776, "H": 583}
+	]
+    },
+    "ENG": {
+        "Background": "IDCheck3_Sell_ENG.png",
+        "Texts": [
+		{"ID": "ID_MSG", "X": 517, "Y": 880, "W": 882, "H": 77}
+	],
+        "Images": [
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101}
+	],
+        "Buttons": [
+		{"ID": "ID_HOME", "X": 72, "Y": 60, "W": 147, "H": 67},
+		{"ID": "ID_NEXT", "X": 72, "Y": 336, "W": 1776, "H": 583}
+	]
+    },
+    "CHS": {
+        "Background": "IDCheck3_Sell_CHS.png",
+        "Texts": [
+		{"ID": "ID_MSG", "X": 517, "Y": 880, "W": 882, "H": 77}
+	],
+        "Images": [
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101}
+	],
+        "Buttons": [
+		{"ID": "ID_HOME", "X": 72, "Y": 60, "W": 147, "H": 67},
+		{"ID": "ID_NEXT", "X": 72, "Y": 336, "W": 1776, "H": 583}
+	]
+    },
+    "CHT": {
+        "Background": "IDCheck3_Sell_CHT.png",
+        "Images": [
+		{"ID": "ID_MSG", "X": 517, "Y": 880, "W": 882, "H": 77}
+	],
+        "Images": [
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101}
+	],
+        "Buttons": [
+		{"ID": "ID_HOME", "X": 72, "Y": 60, "W": 147, "H": 67},
+		{"ID": "ID_NEXT", "X": 72, "Y": 336, "W": 1776, "H": 583}
+	]
+    },
+    "JPN": {
+        "Background": "IDCheck3_Sell_JPN.png",
+        "Texts": [
+		{"ID": "ID_MSG", "X": 517, "Y": 880, "W": 882, "H": 77}
+	],
+        "Images": [
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101}
+	],
+        "Buttons": [
+		{"ID": "ID_HOME", "X": 72, "Y": 60, "W": 147, "H": 67},
+		{"ID": "ID_NEXT", "X": 72, "Y": 336, "W": 1776, "H": 583}
+	]
+    }
+}

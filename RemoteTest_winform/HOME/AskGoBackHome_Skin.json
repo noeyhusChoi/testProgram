@@ -1,0 +1,58 @@
+{
+    "Information": "AskGoBackHome",
+    "Debug": 0,
+    "Offset_X" : 190, 
+    "Offset_Y" : 146, 
+    "Size_W" : 1540, 
+    "Size_H" : 788, 
+    "KOR": {
+        "Background": "AskGoBackHome_KOR.png",
+        "Texts": [
+		{"ID": "ID_MESSAGE", "X": 0, "Y": 385, "W": 1540, "H": 114}
+	],
+        "Buttons": [
+		{"ID": "ID_NO", "X": 555, "Y": 630, "W": 200, "H": 101},
+		{"ID": "ID_YES", "X": 785, "Y": 630, "W": 200, "H": 101}
+	]
+    },
+    "ENG": {
+        "Background": "AskGoBackHome_ENG.png",
+        "Texts": [
+		{"ID": "ID_MESSAGE", "X": 0, "Y": 385, "W": 1540, "H": 114}
+	],
+        "Buttons": [
+		{"ID": "ID_NO", "X": 555, "Y": 630, "W": 200, "H": 101},
+		{"ID": "ID_YES", "X": 785, "Y": 630, "W": 200, "H": 101}
+	]
+    },
+    "CHS": {
+        "Background": "AskGoBackHome_CHS.png",
+         "Texts": [
+		{"ID": "ID_MESSAGE", "X": 0, "Y": 385, "W": 1540, "H": 114}
+	],
+        "Buttons": [
+		{"ID": "ID_NO", "X": 555, "Y": 630, "W": 200, "H": 101},
+		{"ID": "ID_YES", "X": 785, "Y": 630, "W": 200, "H": 101}
+	]
+    },
+    "CHT": {
+        "Background": "AskGoBackHome_CHT.png",
+         "Texts": [
+		{"ID": "ID_MESSAGE", "X": 0, "Y": 385, "W": 1540, "H": 114}
+	],
+        "Buttons": [
+		{"ID": "ID_NO", "X": 555, "Y": 630, "W": 200, "H": 101},
+		{"ID": "ID_YES", "X": 785, "Y": 630, "W": 200, "H": 101}
+	]
+    },
+    "JPN": {
+        "Background": "AskGoBackHome_JPN.png",
+         "Texts": [
+		{"ID": "ID_MESSAGE", "X": 0, "Y": 385, "W": 1540, "H": 114}
+	],
+        "Buttons": [
+		{"ID": "ID_NO", "X": 555, "Y": 630, "W": 200, "H": 101},
+		{"ID": "ID_YES", "X": 785, "Y": 630, "W": 200, "H": 101}
+	]
+    }
+}

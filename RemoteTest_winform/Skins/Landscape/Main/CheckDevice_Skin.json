@@ -1,0 +1,15 @@
+{
+    "Information": "CheckDevice",
+    "Debug": 0,
+    "COM": {
+        "Background": "CheckDevice_BG.png",
+        "Images": [
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101},
+		{"ID": "ID_GIF", "X": 660, "Y": 289, "W": 600, "H": 442},			
+		{"ID": "ID_MSG", "X": 473, "Y": 580, "W": 974, "H": 200}
+	],
+        "Buttons": [
+		{"ID": "ID_NEXT", "X": 473, "Y": 580, "W": 974, "H": 200}
+	]
+    }
+}

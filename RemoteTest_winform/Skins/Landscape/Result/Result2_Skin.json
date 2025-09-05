@@ -1,0 +1,44 @@
+{
+    "Information": "Result2",
+    "Debug": 0,
+    "KOR": {
+        "Background": "Result2_KOR.png",
+        "Images": [
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101}
+	],
+        "Buttons": [
+	]
+    },
+    "ENG": {
+        "Background": "Result2_ENG.png",
+        "Images": [
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101}
+	],
+        "Buttons": [
+	]
+    },
+    "CHS": {
+        "Background": "Result2_CHS.png",
+        "Images": [
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101}
+	],
+        "Buttons": [
+	]
+    },
+    "CHT": {
+        "Background": "Result2_CHT.png",
+        "Images": [
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101}
+	],
+        "Buttons": [
+	]
+    },
+    "JPN": {
+        "Background": "Result2_JPN.png",
+        "Images": [
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101}
+	],
+        "Buttons": [
+	]
+    }
+}

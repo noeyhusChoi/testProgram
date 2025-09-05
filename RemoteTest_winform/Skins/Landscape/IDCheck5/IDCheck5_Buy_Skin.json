@@ -1,0 +1,54 @@
+{
+    "Information": "IDCheck5_Buy",
+    "Debug": 0,
+    "KOR": {
+        "Background": "IDCheck5_Buy_KOR.png",
+        "Images": [
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101}
+	],
+        "Buttons": [
+		{"ID": "ID_HOME", "X": 72, "Y": 60, "W": 146, "H": 64},
+		{"ID": "ID_NEXT", "X": 1433, "Y": 794, "W": 430, "H": 118}
+	]
+    },
+    "ENG": {
+        "Background": "IDCheck5_Buy_ENG.png",
+        "Images": [
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101}
+	],
+        "Buttons": [
+		{"ID": "ID_HOME", "X": 72, "Y": 60, "W": 146, "H": 64},
+		{"ID": "ID_NEXT", "X": 1433, "Y": 794, "W": 430, "H": 118}
+	]
+    },
+    "CHS": {
+        "Background": "IDCheck5_Buy_CHS.png",
+        "Images": [
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101}
+	],
+        "Buttons": [
+		{"ID": "ID_HOME", "X": 72, "Y": 60, "W": 146, "H": 64},
+		{"ID": "ID_NEXT", "X": 1433, "Y": 794, "W": 430, "H": 118}
+	]
+    },
+    "CHT": {
+        "Background": "IDCheck5_Buy_CHT.png",
+        "Images": [
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101}
+	],
+        "Buttons": [
+		{"ID": "ID_HOME", "X": 72, "Y": 60, "W": 146, "H": 64},
+		{"ID": "ID_NEXT", "X": 1433, "Y": 794, "W": 430, "H": 118}
+	]
+    },
+    "JPN": {
+        "Background": "IDCheck5_Buy_JPN.png",
+        "Images": [
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101}
+	],
+        "Buttons": [
+		{"ID": "ID_HOME", "X": 72, "Y": 60, "W": 146, "H": 64},
+		{"ID": "ID_NEXT", "X": 1433, "Y": 794, "W": 430, "H": 118}
+	]
+    }
+}

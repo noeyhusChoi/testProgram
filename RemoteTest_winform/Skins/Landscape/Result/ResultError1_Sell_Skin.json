@@ -1,0 +1,109 @@
+{
+    "Information": "ResultError1_Sell",
+    "Debug": 0,
+    "KOR": {
+        "Background": "ResultError1_Sell_KOR.png",
+        "Images": [
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101}
+	],
+        "Texts": [
+		{"ID": "ID_RECEIVE1", "X": 372, "Y": 467, "W": 506, "H": 45},
+		{"ID": "ID_RECEIVE2", "X": 372, "Y": 538, "W": 506, "H": 45},
+		{"ID": "ID_RECEIVE3", "X": 372, "Y": 579, "W": 577, "H": 20},
+		{"ID": "ID_RECEIVE4", "X": 372, "Y": 643, "W": 486, "H": 55},
+		{"ID": "ID_CSCENTER_TEL", "X": 1145, "Y": 397, "W": 652, "H": 45},
+		{"ID": "ID_BRANCH_NAME", "X": 1145, "Y": 453, "W": 652, "H": 93},
+		{"ID": "ID_BRANCH_ADDR", "X": 1145, "Y": 557, "W": 652, "H": 86},
+		{"ID": "ID_BRANCH_TEL", "X": 1145, "Y": 653, "W": 652, "H": 45},
+		{"ID": "ID_BRANCH_HOURS", "X": 1145, "Y": 709, "W": 652, "H": 45},
+		{"ID": "ID_MSG", "X": 385, "Y": 893, "W": 1150, "H": 77}
+	],
+        "Buttons": [
+		{"ID": "ID_OK", "X": 1108, "Y": 806, "W": 723, "H": 100}
+	]
+    },
+    "ENG": {
+        "Background": "ResultError1_Sell_ENG.png",
+        "Images": [
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101}
+	],
+        "Texts": [
+		{"ID": "ID_RECEIVE1", "X": 372, "Y": 467, "W": 506, "H": 45},
+		{"ID": "ID_RECEIVE2", "X": 372, "Y": 538, "W": 506, "H": 45},
+		{"ID": "ID_RECEIVE3", "X": 372, "Y": 579, "W": 577, "H": 20},
+		{"ID": "ID_RECEIVE4", "X": 372, "Y": 643, "W": 486, "H": 55},
+		{"ID": "ID_CSCENTER_TEL", "X": 1145, "Y": 397, "W": 652, "H": 45},
+		{"ID": "ID_BRANCH_NAME", "X": 1145, "Y": 453, "W": 652, "H": 93},
+		{"ID": "ID_BRANCH_ADDR", "X": 1145, "Y": 557, "W": 652, "H": 86},
+		{"ID": "ID_BRANCH_TEL", "X": 1145, "Y": 653, "W": 652, "H": 45},
+		{"ID": "ID_BRANCH_HOURS", "X": 1145, "Y": 709, "W": 652, "H": 45},
+		{"ID": "ID_MSG", "X": 385, "Y": 893, "W": 1150, "H": 77}
+	],
+        "Buttons": [
+		{"ID": "ID_OK", "X": 1108, "Y": 806, "W": 723, "H": 100}
+	]
+    },
+    "CHS": {
+        "Background": "ResultError1_Sell_CHS.png",
+        "Images": [
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101}
+	],
+        "Texts": [
+		{"ID": "ID_RECEIVE1", "X": 372, "Y": 467, "W": 506, "H": 45},
+		{"ID": "ID_RECEIVE2", "X": 372, "Y": 538, "W": 506, "H": 45},
+		{"ID": "ID_RECEIVE3", "X": 372, "Y": 579, "W": 577, "H": 20},
+		{"ID": "ID_RECEIVE4", "X": 372, "Y": 643, "W": 486, "H": 55},
+		{"ID": "ID_CSCENTER_TEL", "X": 1145, "Y": 397, "W": 652, "H": 45},
+		{"ID": "ID_BRANCH_NAME", "X": 1145, "Y": 453, "W": 652, "H": 93},
+		{"ID": "ID_BRANCH_ADDR", "X": 1145, "Y": 557, "W": 652, "H": 86},
+		{"ID": "ID_BRANCH_TEL", "X": 1145, "Y": 653, "W": 652, "H": 45},
+		{"ID": "ID_BRANCH_HOURS", "X": 1145, "Y": 709, "W": 652, "H": 45},
+		{"ID": "ID_MSG", "X": 385, "Y": 893, "W": 1150, "H": 77}
+	],
+        "Buttons": [
+		{"ID": "ID_OK", "X": 1108, "Y": 806, "W": 723, "H": 100}
+	]
+    },
+    "CHT": {
+        "Background": "ResultError1_Sell_CHT.png",
+        "Images": [
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101}
+	],
+        "Texts": [
+		{"ID": "ID_RECEIVE1", "X": 372, "Y": 467, "W": 506, "H": 45},
+		{"ID": "ID_RECEIVE2", "X": 372, "Y": 538, "W": 506, "H": 45},
+		{"ID": "ID_RECEIVE3", "X": 372, "Y": 579, "W": 577, "H": 20},
+		{"ID": "ID_RECEIVE4", "X": 372, "Y": 643, "W": 486, "H": 55},
+		{"ID": "ID_CSCENTER_TEL", "X": 1145, "Y": 397, "W": 652, "H": 45},
+		{"ID": "ID_BRANCH_NAME", "X": 1145, "Y": 453, "W": 652, "H": 93},
+		{"ID": "ID_BRANCH_ADDR", "X": 1145, "Y": 557, "W": 652, "H": 86},
+		{"ID": "ID_BRANCH_TEL", "X": 1145, "Y": 653, "W": 652, "H": 45},
+		{"ID": "ID_BRANCH_HOURS", "X": 1145, "Y": 709, "W": 652, "H": 45},
+		{"ID": "ID_MSG", "X": 385, "Y": 893, "W": 1150, "H": 77}
+	],
+        "Buttons": [
+		{"ID": "ID_OK", "X": 1108, "Y": 806, "W": 723, "H": 100}
+	]
+    },
+    "JPN": {
+        "Background": "ResultError1_Sell_JPN.png",
+        "Images": [
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101}
+	],
+        "Texts": [
+		{"ID": "ID_RECEIVE1", "X": 372, "Y": 467, "W": 506, "H": 45},
+		{"ID": "ID_RECEIVE2", "X": 372, "Y": 538, "W": 506, "H": 45},
+		{"ID": "ID_RECEIVE3", "X": 372, "Y": 579, "W": 577, "H": 20},
+		{"ID": "ID_RECEIVE4", "X": 372, "Y": 643, "W": 486, "H": 55},
+		{"ID": "ID_CSCENTER_TEL", "X": 1145, "Y": 397, "W": 652, "H": 45},
+		{"ID": "ID_BRANCH_NAME", "X": 1145, "Y": 453, "W": 652, "H": 93},
+		{"ID": "ID_BRANCH_ADDR", "X": 1145, "Y": 557, "W": 652, "H": 86},
+		{"ID": "ID_BRANCH_TEL", "X": 1145, "Y": 653, "W": 652, "H": 45},
+		{"ID": "ID_BRANCH_HOURS", "X": 1145, "Y": 709, "W": 652, "H": 45},
+		{"ID": "ID_MSG", "X": 385, "Y": 893, "W": 1150, "H": 77}
+	],
+        "Buttons": [
+		{"ID": "ID_OK", "X": 1108, "Y": 806, "W": 723, "H": 100}
+	]
+    }
+}

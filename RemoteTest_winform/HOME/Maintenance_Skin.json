@@ -1,0 +1,94 @@
+{
+    "Information": "Maintenance",
+    "Debug": 0,
+    "KOR": {
+        "Background": "Maintenance_KOR.png",
+        "Texts": [
+		{"ID": "ID_MESSAGE", "X": 551, "Y": 447, "W": 818, "H": 200}
+	],
+        "Images": [
+		{"ID": "ID_FRAME", "X": 190, "Y": 146, "W": 1540, "H": 788},		
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101}
+	],
+        "Buttons": [
+		{"ID": "ID_CLOSE", "X": 1880, "Y": 0, "W": 40, "H": 40},
+		{"ID": "ID_ENG", "X": 150, "Y": 784, "W": 301, "H": 108},
+		{"ID": "ID_CHS", "X": 480, "Y": 784, "W": 301, "H": 108},
+		{"ID": "ID_CHT", "X": 810, "Y": 784, "W": 301, "H": 108},
+		{"ID": "ID_JPN", "X": 1139, "Y": 784, "W": 301, "H": 108},
+		{"ID": "ID_KOR", "X": 1469, "Y": 784, "W": 301, "H": 108}
+	]
+    },
+    "ENG": {
+        "Background": "Maintenance_ENG.png",
+        "Texts": [
+		{"ID": "ID_MESSAGE", "X": 551, "Y": 447, "W": 818, "H": 200}
+	],
+        "Images": [
+		{"ID": "ID_FRAME", "X": 190, "Y": 146, "W": 1540, "H": 788},		
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101}
+	],
+        "Buttons": [
+		{"ID": "ID_CLOSE", "X": 1880, "Y": 0, "W": 40, "H": 40},
+		{"ID": "ID_ENG", "X": 150, "Y": 784, "W": 301, "H": 108},
+		{"ID": "ID_CHS", "X": 480, "Y": 784, "W": 301, "H": 108},
+		{"ID": "ID_CHT", "X": 810, "Y": 784, "W": 301, "H": 108},
+		{"ID": "ID_JPN", "X": 1139, "Y": 784, "W": 301, "H": 108},
+		{"ID": "ID_KOR", "X": 1469, "Y": 784, "W": 301, "H": 108}
+	]
+    },
+    "CHS": {
+        "Background": "Maintenance_CHS.png",
+        "Texts": [
+		{"ID": "ID_MESSAGE", "X": 551, "Y": 447, "W": 818, "H": 200}
+	],
+        "Images": [
+		{"ID": "ID_FRAME", "X": 190, "Y": 146, "W": 1540, "H": 788},
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101}
+	],
+        "Buttons": [
+		{"ID": "ID_CLOSE", "X": 1880, "Y": 0, "W": 40, "H": 40},
+		{"ID": "ID_ENG", "X": 150, "Y": 784, "W": 301, "H": 108},
+		{"ID": "ID_CHS", "X": 480, "Y": 784, "W": 301, "H": 108},
+		{"ID": "ID_CHT", "X": 810, "Y": 784, "W": 301, "H": 108},
+		{"ID": "ID_JPN", "X": 1139, "Y": 784, "W": 301, "H": 108},
+		{"ID": "ID_KOR", "X": 1469, "Y": 784, "W": 301, "H": 108}
+	]
+    },
+    "CHT": {
+        "Background": "Maintenance_CHT.png",
+        "Texts": [
+		{"ID": "ID_MESSAGE", "X": 551, "Y": 447, "W": 818, "H": 200}
+	],
+        "Images": [
+		{"ID": "ID_FRAME", "X": 190, "Y": 146, "W": 1540, "H": 788},	
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101}
+	],
+        "Buttons": [
+		{"ID": "ID_CLOSE", "X": 1880, "Y": 0, "W": 40, "H": 40},
+		{"ID": "ID_ENG", "X": 150, "Y": 784, "W": 301, "H": 108},
+		{"ID": "ID_CHS", "X": 480, "Y": 784, "W": 301, "H": 108},
+		{"ID": "ID_CHT", "X": 810, "Y": 784, "W": 301, "H": 108},
+		{"ID": "ID_JPN", "X": 1139, "Y": 784, "W": 301, "H": 108},
+		{"ID": "ID_KOR", "X": 1469, "Y": 784, "W": 301, "H": 108}
+	]
+    },
+    "JPN": {
+        "Background": "Maintenance_JPN.png",
+        "Texts": [
+		{"ID": "ID_MESSAGE", "X": 551, "Y": 447, "W": 818, "H": 200}
+	],
+        "Images": [
+		{"ID": "ID_FRAME", "X": 190, "Y": 146, "W": 1540, "H": 788},
+		{"ID": "ID_BRANCH_QR", "X": 66, "Y": 951, "W": 450, "H": 101}
+	],
+        "Buttons": [
+		{"ID": "ID_CLOSE", "X": 1880, "Y": 0, "W": 40, "H": 40},
+		{"ID": "ID_ENG", "X": 150, "Y": 784, "W": 301, "H": 108},
+		{"ID": "ID_CHS", "X": 480, "Y": 784, "W": 301, "H": 108},
+		{"ID": "ID_CHT", "X": 810, "Y": 784, "W": 301, "H": 108},
+		{"ID": "ID_JPN", "X": 1139, "Y": 784, "W": 301, "H": 108},
+		{"ID": "ID_KOR", "X": 1469, "Y": 784, "W": 301, "H": 108}
+	]
+    }
+}

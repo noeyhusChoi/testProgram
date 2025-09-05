@@ -1,0 +1,48 @@
+{
+    "Information": "Buy1_2_2",
+    "Debug": 0,
+    "Offset_X" : 190, 
+    "Offset_Y" : 146, 
+    "Size_W" : 1540, 
+    "Size_H" : 788, 
+    "KOR": {
+        "Background": "Buy1_2_2_KOR.png",
+        "Texts": [
+	],
+        "Buttons": [
+		{"ID": "ID_OK", "X": 555, "Y": 630, "W": 430, "H": 101}
+	]
+    },
+    "ENG": {
+        "Background": "Buy1_2_2_ENG.png",
+        "Texts": [
+	],
+        "Buttons": [
+		{"ID": "ID_OK", "X": 555, "Y": 630, "W": 430, "H": 101}
+	]
+    },
+    "CHS": {
+        "Background": "Buy1_2_2_CHS.png",
+        "Texts": [
+	],
+        "Buttons": [
+		{"ID": "ID_OK", "X": 555, "Y": 630, "W": 430, "H": 101}
+	]
+    },
+    "CHT": {
+        "Background": "Buy1_2_2_CHT.png",
+        "Texts": [
+	],
+        "Buttons": [
+		{"ID": "ID_OK", "X": 555, "Y": 630, "W": 430, "H": 101}
+	]
+    },
+    "JPN": {
+        "Background": "Buy1_2_2_JPN.png",
+        "Texts": [
+	],
+        "Buttons": [
+		{"ID": "ID_OK", "X": 555, "Y": 630, "W": 430, "H": 101}
+	]
+    }
+}
